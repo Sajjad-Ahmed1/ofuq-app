@@ -1,16 +1,16 @@
 {
   "student": {
+    "version": "1.0.8",
+    "build": 9,
+    "minBuild": 1,
+    "url": "https://github.com/Sajjad-Ahmed1/ofuq-app/raw/main/OFUQ-Student.apk",
+    "notes": "تحسينات بالواجهة وحلقة انتظار داخل الأزرار أثناء الإرسال."
+  },
+  "parent": {
     "version": "1.0.6",
     "build": 7,
     "minBuild": 1,
-    "url": "https://github.com/Sajjad-Ahmed1/ofuq-app/raw/main/OFUQ-Student.apk",
-    "notes": "تفعيل إشعارات المدرسة لكل المستخدمين."
-  },
-  "parent": {
-    "version": "1.0.4",
-    "build": 5,
-    "minBuild": 1,
     "url": "https://github.com/Sajjad-Ahmed1/ofuq-app/raw/main/OFUQ-Parent.apk",
-    "notes": "أيقونة التطبيق الجديدة."
+    "notes": "تحسينات بالواجهة: بنر الخصم، شاشة التسجيل، مراسلة المعلم، البار السفلي، وحلقة انتظار داخل الأزرار."
   }
 }
